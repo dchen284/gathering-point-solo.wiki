@@ -6,3 +6,4 @@ Welcome to the Gathering Point wiki!
 * Link to Scorecard: [https://docs.google.com/spreadsheets/d/1gy5UWXaWa7xhX0dlCB_5Z-NU8a1thASgbetX5e6bYec/edit#gid=1030287311](https://docs.google.com/spreadsheets/d/1gy5UWXaWa7xhX0dlCB_5Z-NU8a1thASgbetX5e6bYec/edit#gid=1030287311)
 
 ## Database Structure
+![Database Structure](https://i.imgur.com/rAnEwkA.png)
