@@ -1,1 +1,0 @@
-![Database Structure](https://i.imgur.com/rAnEwkA.png)
