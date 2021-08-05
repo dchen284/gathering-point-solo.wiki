@@ -1,6 +1,6 @@
-* User sign-in and sign-out
-* Events (CRUD)
-* Registration/Tickets (CRD)
-* Categories
-* Likes (CRD)
-* Search
+* User sign-in and sign-out (Create, Read, Delete)
+* Events (Create, Read, Update, Delete)
+* Registration/Tickets (Create, Read, Delete)
+* Categories (Read)
+* Likes (Create, Read, Delete)
+* Search (Read)
